@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+:root{
+  --primary-color: #f2dec4;
+  --secondary-color: #d4a373;
+  --tertiary-color: #9a6a4e;
+  --quartary-color: #4a3123;
+}
+
+* {
+  font-family: 'Comic Neue', cursive;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: var(--primary-color);
+}
+
+.header{
+  background-color: white;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+.header .logo i{
+  background-color: var(--quartary-color);
+  color: white;
+  padding: 10px;
+  border-radius: 20%;
+}
+
+.header .logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header .subtitle{
+  color: gray;
+}
+
+.header .user-info{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-header, .btn-buy{
+  background-color: var(--quartary-color);
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+  padding: 10px;
+  width: 30vw;
+  height: 50vh;
+  background-color: var(--tertiary-color);
+  border-radius: 20px;
+}
+
+.loginForm{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 80%;
+  margin: 10px 0;
+}
+
+.login-container input{
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+
+.login-container .btn-login{
+  background-color: var(--quartary-color);
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dashboard-container{
+  padding: 10px;
+}
+
+.dashboard-container .books-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-container .book-card{
+  background-color: white;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.book-information-card{
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.btn-back{
+  background-color: var(--quartary-color);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-start;
+}
